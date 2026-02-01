@@ -1,0 +1,46 @@
+# PDF 生成設定（繁體中文）
+# 與 Pandoc 搭配使用，將 Markdown 轉換為 PDF
+
+# 元數據
+title: "金融科技趨勢摘要"
+author: "金融科技趨勢分析系統"
+date: "{{ publication_date }}"
+lang: zh-TW
+
+# PDF 設定
+papersize: a4
+geometry:
+  - margin=1in
+  - top=1.5in
+fontsize: 11pt
+
+# 中文字型設定（需要安裝中文字型）
+mainfont: "Noto Sans CJK TC"  # 或 "Microsoft JhengHei", "PingFang TC"
+CJKmainfont: "Noto Sans CJK TC"
+monofont: "Courier New"
+
+# 樣式
+colorlinks: true
+linkcolor: blue
+urlcolor: blue
+toccolor: blue
+
+# 目錄
+toc: true
+toc-depth: 2
+toc-title: "目錄"
+
+# 頁首/頁尾
+header-includes: |
+  \usepackage{fancyhdr}
+  \usepackage{xeCJK}
+  \pagestyle{fancy}
+  \fancyhead[L]{金融科技趨勢摘要}
+  \fancyhead[R]{第 {{ edition_number }} 期}
+  \fancyfoot[C]{\thepage}
+
+# 編號
+number-sections: true
+
+# 程式碼區塊（如有）
+listings: true

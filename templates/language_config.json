@@ -1,0 +1,51 @@
+{
+  "supported_languages": {
+    "en": {
+      "name": "English",
+      "template": "newsletter_template.md",
+      "pdf_config": "pdf_config.yaml",
+      "example": "example_newsletter.md",
+      "status_terms": {
+        "emerging": "Emerging",
+        "accelerating": "Accelerating",
+        "mainstream": "Mainstream",
+        "plateauing": "Plateauing",
+        "declining": "Declining"
+      },
+      "priority_terms": {
+        "very_high": "Very High",
+        "high": "High",
+        "medium": "Medium",
+        "low": "Low"
+      }
+    },
+    "zh-TW": {
+      "name": "繁體中文",
+      "template": "newsletter_template_zh-TW.md",
+      "pdf_config": "pdf_config_zh-TW.yaml",
+      "example": "example_newsletter_zh-TW.md",
+      "status_terms": {
+        "emerging": "新興",
+        "accelerating": "加速成長",
+        "mainstream": "主流化",
+        "plateauing": "趨緩",
+        "declining": "衰退"
+      },
+      "priority_terms": {
+        "very_high": "極高",
+        "high": "高",
+        "medium": "中",
+        "low": "低"
+      },
+      "fonts": {
+        "mainfont": "Noto Sans CJK TC",
+        "alternatives": ["Microsoft JhengHei", "PingFang TC", "Heiti TC"]
+      }
+    }
+  },
+  "default_language": "en",
+  "agent_prompt": {
+    "language_selection": "Please select the language for the newsletter:\n1. English (en)\n2. 繁體中文 (zh-TW)\n\nWhich language would you like to use?",
+    "confirm_selection": "Newsletter will be generated in {language_name}. Confirm? (yes/no)"
+  }
+}

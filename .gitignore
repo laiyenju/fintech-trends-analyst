@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Collected Articles (can be large, optionally commit)
+sources/collected_articles_*.json
+
+# Personal/Sensitive Data
+# Uncomment these if you have sensitive company or source data:
+# data/sources-database.json
+# data/companies-tracking.json
+
+# Archive (optional - commit if you want version history)
+# archive/**/*.md
+# archive/**/*.json
+
+# Temporary files
+*.tmp
+*.log
+.cache/
+
+# Output files
+output/
+exports/
+*.pdf
+*.html
+
+# OS generated files
+Thumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Claude Code local config (if any)
+.claude/
+!.claude/agents/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/

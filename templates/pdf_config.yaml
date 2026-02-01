@@ -1,0 +1,41 @@
+# PDF Generation Configuration
+# Used with Pandoc for converting Markdown to PDF
+
+# Metadata
+title: "FinTech Trends Brief"
+author: "FinTech Trends Analyst"
+date: "{{ publication_date }}"
+
+# PDF Settings
+papersize: a4
+geometry:
+  - margin=1in
+  - top=1.5in
+fontsize: 11pt
+mainfont: "Helvetica"
+monofont: "Courier New"
+
+# Styling
+colorlinks: true
+linkcolor: blue
+urlcolor: blue
+toccolor: blue
+
+# Table of Contents
+toc: true
+toc-depth: 2
+toc-title: "Contents"
+
+# Header/Footer
+header-includes: |
+  \usepackage{fancyhdr}
+  \pagestyle{fancy}
+  \fancyhead[L]{FinTech Trends Brief}
+  \fancyhead[R]{Edition {{ edition_number }}}
+  \fancyfoot[C]{\thepage}
+
+# Numbering
+number-sections: true
+
+# Code blocks (if any)
+listings: true
